@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AetherSearch - Advanced AI RAG & Semantic Search Portal</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/landing.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-pulse"></span>
+                <span class="logo-text">AetherSearch</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#benefits">Key Benefits</a>
+                <a href="#use-cases">Use Cases</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#faq">FAQ</a>
+                <a href="/portal" class="nav-cta">Launch Application 🚀</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-badge">🪐 Live AI RAG Workspace</div>
+            <h1 class="hero-title">Next-Gen AI RAG & <br><span class="gradient-text">Semantic Search Engine</span></h1>
+            <p class="hero-subtitle">Scrape custom web assets, compile tokenized word vectors in real-time, compute similarity relevance ranks, and synthesize contexts using advanced cloud intelligence.</p>
+            
+            <div class="hero-actions">
+                <a href="/portal" class="hero-btn primary-btn">Launch Interactive RAG App</a>
+                <a href="#architecture" class="hero-btn secondary-btn">Review Tech Architecture</a>
+            </div>
+
+            <!-- Glassmorphism Mockup Display -->
+            <div class="app-mockup glass-panel">
+                <div class="mockup-header">
+                    <div class="mockup-dots">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <div class="mockup-address">https://aethersearch.ai/portal</div>
+                </div>
+                <div class="mockup-body">
+                    <div class="mockup-sidebar">
+                        <div class="sidebar-item active">💬 AI Chat & RAG</div>
+                        <div class="sidebar-item">🔍 Semantic Engine</div>
+                        <div class="sidebar-item">🗂️ Corpus Manager</div>
+                        <div class="sidebar-item">⚙️ Settings</div>
+                    </div>
+                    <div class="mockup-workspace">
+                        <div class="mockup-chat-msg user">"What is Python list comprehension?"</div>
+                        <div class="mockup-chat-msg bot">
+                            <strong>AetherSearch AI:</strong> List comprehension provides a concise syntax to create lists.
+                            <div class="mockup-citations">
+                                <span>📄 python_docs.txt • 98% Match</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Engine Features</h2>
+            <p class="section-subtitle">A professional end-to-end knowledge-base vector processing pipeline built for speed and reliability.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card glass-panel">
+                    <span class="feature-icon">🔍</span>
+                    <h3>Semantic Search Engine</h3>
+                    <p>Analyzes input terms dynamically to build structural vocabulary maps, calculating instant similarity margins to fetch positive matching text blocks.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <span class="feature-icon">🌐</span>
+                    <h3>Web Scraper & Sanitizer</h3>
+                    <p>Scrapes web text modules on-demand, sanitizes elements (removing styles, scripts, footer boilers) using robust parsers, and appends them to local knowledge directories.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <span class="feature-icon">🧠</span>
+                    <h3>RAG Context Synthesis</h3>
+                    <p>Compiles vectorized search fragments into custom LLM system prompts and generates synthesized, factual summaries using advanced cloud services.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <span class="feature-icon">🎤</span>
+                    <h3>STT & TTS Support</h3>
+                    <p>Features browser-level voice dictation (Speech-to-Text) for user prompts alongside optional Text-to-Speech response voice playback.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Benefits Section -->
+    <section id="benefits" class="section section-dark">
+        <div class="section-container">
+            <h2 class="section-title">Why AetherSearch?</h2>
+            <p class="section-subtitle">A secure, ultra-fast RAG platform designed to replace heavy enterprise search software.</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card glass-panel">
+                    <span class="benefit-tag success-tag">✓ Privacy First</span>
+                    <h3>Local Vector Space</h3>
+                    <p>All indexing, vector coordinate fitting, and corpus data operations happen directly on your host machine. Your intellectual property stays 100% private.</p>
+                </div>
+                
+                <div class="benefit-card glass-panel">
+                    <span class="benefit-tag success-tag">✓ Speed Focused</span>
+                    <h3>Instant Vector Compile</h3>
+                    <p>No tedious preprocessing cycles. Crawl any URL, parse the raw text, rebuild the index, and query the new corpus in under 5 seconds.</p>
+                </div>
+                
+                <div class="benefit-card glass-panel">
+                    <span class="benefit-tag success-tag">✓ Accuracy Driven</span>
+                    <h3>Factual Synthesis</h3>
+                    <p>By extracting only high-scoring paragraphs to compile context, the system reduces LLM token costs and eliminates hallucinated answers completely.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section id="use-cases" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Core Use Cases</h2>
+            <p class="section-subtitle">How AetherSearch solves knowledge retrieval problems across different industries.</p>
+            
+            <div class="use-cases-grid">
+                <div class="use-case-card glass-panel">
+                    <div class="use-case-header">
+                        <span class="use-case-icon">📞</span>
+                        <h3>Smart Customer Support</h3>
+                    </div>
+                    <p>Crawl your company documentation, product guides, and FAQs. AetherSearch will instantly answer user queries with direct citations to original guidelines.</p>
+                </div>
+                
+                <div class="use-case-card glass-panel">
+                    <div class="use-case-header">
+                        <span class="use-case-icon">📚</span>
+                        <h3>Academic & Research Hub</h3>
+                    </div>
+                    <p>Upload textbooks, manuals, or research papers. Retrieve key references instantly and let the synthesizer generate summaries across multiple chapters.</p>
+                </div>
+                
+                <div class="use-case-card glass-panel">
+                    <div class="use-case-header">
+                        <span class="use-case-icon">📝</span>
+                        <h3>Personal Knowledge Base</h3>
+                    </div>
+                    <p>Paste notes, draft documents, or save articles. Quickly locate relevant ideas and cross-reference information inside a secure, searchable local dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="section section-dark">
+        <div class="section-container">
+            <h2 class="section-title">Technical Pipeline Architecture</h2>
+            <p class="section-subtitle">How AetherSearch connects vector models, scraper bots, relational database controllers, and LLM providers.</p>
+            
+            <div class="architecture-grid">
+                <div class="arch-card glass-panel">
+                    <div class="arch-num">01</div>
+                    <h3>Crawler & Intake</h3>
+                    <p>User inputs URLs or custom texts. The crawling bots sanitize raw strings and output structural paragraphs to local directories.</p>
+                </div>
+                
+                <div class="arch-card glass-panel">
+                    <div class="arch-num">02</div>
+                    <h3>Vector Fitting</h3>
+                    <p>The vectorizing models tokenize vocabulary indices and serialize matrix coordinates into structured binary archives.</p>
+                </div>
+                
+                <div class="arch-card glass-panel">
+                    <div class="arch-num">03</div>
+                    <h3>Relevance Ranking</h3>
+                    <p>User search strings calculate positive similarity scores. Top-matching text blocks are dynamically extracted.</p>
+                </div>
+                
+                <div class="arch-card glass-panel">
+                    <div class="arch-num">04</div>
+                    <h3>Context Synthesis</h3>
+                    <p>Extracted matching text snippets are compiled into system payloads for highly-accurate synthesized answers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Everything you need to know about the RAG implementation and search features.</p>
+            
+            <div class="faq-deck">
+                <div class="faq-item glass-panel">
+                    <h3>💡 What is Retrieval-Augmented Generation (RAG)?</h3>
+                    <p>RAG is an advanced AI architecture that merges a search engine with a Large Language Model. Instead of relying solely on the LLM's pre-trained weights (which can hallucinate), the system queries a local index for exact matches, retrieves the relevant text, and feeds it as active reference context to the generator for factual, cited answers.</p>
+                </div>
+                
+                <div class="faq-item glass-panel">
+                    <h3>🌐 How does the Web Crawler sanitize scraped pages?</h3>
+                    <p>When you trigger a URL crawl, our crawler sets browser-like headers to avoid being blocked. Once the raw HTML is retrieved, it strips out boilerplate elements such as advertisements, navigation bars, headers, footers, scripts, and CSS. The resulting sanitized text ensures that your vector search index remains clean and focused.</p>
+                </div>
+                
+                <div class="faq-item glass-panel">
+                    <h3>🔒 Is my corpus data sent to external servers?</h3>
+                    <p>No! The vector databases, vocabulary indices, database files, and crawling engines are hosted 100% locally. External API calls are only made during the final LLM text synthesis phase, where only the highly-relevant matching text snippets (not your entire files) are sent to generate the final response.</p>
+                </div>
+                
+                <div class="faq-item glass-panel">
+                    <h3>⚙️ Can I use my own API credentials?</h3>
+                    <p>Yes! To prevent rate-limiting and showcase production flexibility, AetherSearch features a **System Settings Console** in the portal where recruiters can input their own Groq API keys and toggle between lightweight and heavy cloud models instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Rich Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-grid">
+
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-pulse"></span>
+                        <span class="logo-text">AetherSearch</span>
+                    </div>
+                    <p class="footer-tagline">An advanced AI-powered Retrieval-Augmented Generation (RAG) & Semantic Search portal, built to showcase full-stack machine learning engineering.</p>
+                    <div class="footer-status">
+                        <span class="status-dot"></span>
+                        <span>All systems live & operational</span>
+                    </div>
+                </div>
+
+                <!-- Navigation Links Column -->
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#features">Engine Features</a></li>
+                        <li><a href="#benefits">Key Benefits</a></li>
+                        <li><a href="#use-cases">Use Cases</a></li>
+                        <li><a href="#architecture">Tech Architecture</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Application Links Column -->
+                <div class="footer-col">
+                    <h4>Application</h4>
+                    <ul>
+                        <li><a href="/portal">🚀 Launch RAG Portal</a></li>
+                        <li><a href="/portal#pane-chat">💬 AI Chat Mode</a></li>
+                        <li><a href="/portal#pane-search">🔍 Semantic Engine</a></li>
+                        <li><a href="/portal#pane-corpus">🗂️ Corpus Manager</a></li>
+                        <li><a href="/portal#pane-settings">⚙️ Settings Console</a></li>
+                    </ul>
+                </div>
+
+                <!-- Project Info Column -->
+                <div class="footer-col">
+                    <h4>Project Info</h4>
+                    <ul>
+                        <li><span class="footer-meta-label">Creator</span> Ansh Agarwal</li>
+                        <li><span class="footer-meta-label">Type</span> Portfolio Project</li>
+                        <li><span class="footer-meta-label">License</span> Open Source</li>
+                        <li><span class="footer-meta-label">Backend</span> Flask / Python 3</li>
+                        <li><span class="footer-meta-label">AI Provider</span> Groq Cloud</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <p>© 2026 AetherSearch — Engineered as a Premium AI Portfolio Project for Job Placements.</p>
+                <div class="footer-bottom-links">
+                    <a href="/">Landing Page</a>
+                    <span class="footer-divider">•</span>
+                    <a href="/portal">RAG Portal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
